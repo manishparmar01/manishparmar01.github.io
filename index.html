@@ -3,87 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manish Parmar — Software Developer</title>
-<meta name="description" content="Manish Parmar, software developer building with .NET, Rust and real-time systems.">
+<title>Manish Parmar — .NET Developer</title>
+<meta name="description" content="Manish Parmar is a .NET developer in Ahmedabad building scalable backend and real-time systems with ASP.NET Core, SignalR, RabbitMQ, Redis and Azure.">
 <style>
-  :root{color-scheme:dark;--bg:#0b0f17;--card:#121826;--line:#1f2a3d;--text:#e8edf5;--muted:#94a3b8;--accent:#f97316;--accent2:#3b82f6}
-  *{box-sizing:border-box}html{scroll-behavior:smooth}
-  body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(60rem 30rem at 15% -10%,rgba(249,115,22,.18),transparent),radial-gradient(50rem 28rem at 90% 0,rgba(59,130,246,.16),transparent),var(--bg);color:var(--text);line-height:1.65}
-  .wrap{max-width:880px;margin:0 auto;padding:28px 22px 72px}
-  nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0 34px}
-  .logo{font-weight:800;letter-spacing:-.02em;font-size:1.1rem}.logo span{color:var(--accent)}
-  nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:.95rem}nav a:hover{color:var(--text)}
-  .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
-  h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.02;letter-spacing:-.04em;margin:12px 0}
-  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{font-size:1.2rem;color:var(--muted);max-width:640px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 8px}
-  .btn{display:inline-block;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:650}
-  .btn.primary{background:var(--accent);color:#fff}.btn.ghost{border:1px solid var(--line);color:var(--text)}
-  section{margin-top:56px}h2{font-size:1.55rem;letter-spacing:-.02em;margin:0 0 16px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-  .card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.97rem}
-  .tags{display:flex;flex-wrap:wrap;gap:8px}
-  .tag{border:1px solid var(--line);background:var(--card);padding:7px 13px;border-radius:999px;font-size:.9rem;color:var(--muted)}
-  .live{display:inline-flex;align-items:center;gap:8px;color:#4ade80;font-weight:650;font-size:.92rem}
-  .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.15);animation:pulse 2s infinite}
-  @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(34,197,94,.05)}}
-  #btc{font-variant-numeric:tabular-nums;font-weight:750;color:var(--text)}
-  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-  footer a{color:var(--muted)}
+  :root{--text:#111;--muted:#555;--faint:#888;--line:#e5e5e5;--link:#111}
+  @media (prefers-color-scheme:dark){:root{--text:#e8e8e8;--muted:#a3a3a3;--faint:#737373;--line:#262626;--link:#e8e8e8}}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--text);background:Canvas}
+  main{max-width:680px;margin:0 auto;padding:72px 24px 96px}
+  h1{font-size:28px;font-weight:650;letter-spacing:-.02em;margin:0}
+  .role{color:var(--muted);margin:4px 0 0}
+  .links{margin:18px 0 0;font-size:14px}
+  a{color:var(--link);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+  a:hover{text-decoration-color:var(--text)}
+  .links a{margin-right:16px}
+  h2{font-size:13px;font-weight:650;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin:56px 0 16px}
+  p{margin:0 0 16px;color:var(--muted)}p strong{color:var(--text);font-weight:600}
+  .item{padding:18px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:none;padding-top:0}
+  .item h3{font-size:16px;font-weight:600;margin:0}
+  .meta{font-size:14px;color:var(--faint);margin:2px 0 8px}
+  .item p{margin:0;font-size:15px}
+  .tech{font-size:14px;color:var(--faint);margin-top:8px}
+  ul{margin:0;padding:0;list-style:none}
+  li{padding:7px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+  li:first-child{border-top:none;padding-top:0}
+  li strong{color:var(--text);font-weight:600}
+  footer{margin-top:72px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--faint)}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <div class="logo">manish<span>.</span>parmar</div>
-    <div><a href="#about">About</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="https://github.com/manishparmar01">GitHub</a></div>
-  </nav>
-  <p class="eyebrow">Software Developer · Ahmedabad, India</p>
-  <h1>Hi, I’m Manish.<br>I build <span class="grad">real-time systems</span> and run them on hardware I control.</h1>
-  <p class="lead">.NET developer exploring Rust, WebSockets, APIs and self-hosting — from cloud VMs down to an old Android phone turned into a home server.</p>
-  <div class="cta">
-    <a class="btn primary" href="https://github.com/manishparmar01">View GitHub</a>
-    <a class="btn ghost" href="#projects">See projects</a>
+<main>
+  <h1>Manish Parmar</h1>
+  <p class="role">.NET Developer — Ahmedabad, India</p>
+  <p class="links">
+    <a href="https://github.com/manishparmar01">GitHub</a>
+    <a href="mailto:imanishparmar9898@outlook.com">Email</a>
+  </p>
+
+  <h2>About</h2>
+  <p>I build <strong>performance-centric, scalable backend applications</strong> with C# and ASP.NET Core. Since 2021 I have worked on real-time communication, finance, HR and travel systems — designing APIs, distributed messaging, and the data layer underneath them.</p>
+  <p>My focus is clean, maintainable code: clean architecture, careful database design, and systems that stay fast as load grows.</p>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <h3>.NET Developer</h3>
+    <p class="meta">November 2022 — Present</p>
+    <p>Web applications and APIs on ASP.NET Core (.NET Core 3.1 and later) with SQL Server, using Dapper, Entity Framework and ADO.NET. Backend design, implementation and bug fixing, working with project managers and cross-functional teams to deliver to deadline.</p>
   </div>
-  <p class="live"><span class="dot"></span> Live BTC/USD&nbsp;<span id="btc">connecting…</span></p>
-  <section id="about">
-    <h2>About me</h2>
-    <p style="color:var(--muted);max-width:680px">I like understanding how things actually work — then building them myself. My current playground: a Redmi K20 running Linux services 24×7, a live Bitcoin price broadcaster written in Rust, token-proxy APIs, and cloud infrastructure on Oracle Cloud. I care about small, fast, dependable software.</p>
-  </section>
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="card"><h3>DailyBreif</h3><p>Live Bitcoin price service. Polls Coinbase every 2 seconds and broadcasts ticks to WebSocket clients. Built in ASP.NET Core, rewritten in Rust (3 MB RAM) and hosted on an old Android phone.</p></div>
-      <div class="card"><h3>Phone Home Server</h3><p>Redmi K20 + Termux + Tailscale running Node APIs, a Rust API, tunnels and watchdogs — a pocket Linux server with boot recovery.</p></div>
-      <div class="card"><h3>Sentry Token Proxy</h3><p>Zero-dependency Node proxy that injects API tokens server-side, so clients never see the real credential.</p></div>
-      <div class="card"><h3>MCP Server</h3><p>Model Context Protocol server over Streamable HTTP with API-key auth, connecting custom tools to AI assistants.</p></div>
-    </div>
-  </section>
-  <section id="stack">
-    <h2>Stack</h2>
-    <div class="tags">
-      <span class="tag">C# / .NET 10</span><span class="tag">ASP.NET Core</span><span class="tag">Rust</span>
-      <span class="tag">Node.js</span><span class="tag">WebSockets</span><span class="tag">REST APIs</span>
-      <span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">Tailscale</span>
-      <span class="tag">Cloudflare Tunnel</span><span class="tag">Oracle Cloud</span><span class="tag">GitHub</span>
-    </div>
-  </section>
-  <footer>
-    <span>© 2026 Manish Parmar</span>
-    <span><a href="https://github.com/manishparmar01">github.com/manishparmar01</a></span>
-  </footer>
-</div>
-<script>
-  const el=document.getElementById('btc');
-  function connect(){
-    const ws=new WebSocket('wss://wasp-juggle-tapeless.ngrok-free.dev/ws');
-    ws.onmessage=e=>{try{const t=JSON.parse(e.data);el.textContent='$'+Number(t.priceUsd).toLocaleString('en-US',{minimumFractionDigits:2});}catch(_){}};
-    ws.onclose=()=>{el.textContent='reconnecting…';setTimeout(connect,3000);};
-    ws.onerror=()=>ws.close();
-  }
-  connect();
-</script>
+  <div class="item">
+    <h3>Junior .NET Developer</h3>
+    <p class="meta">November 2021 — November 2022</p>
+    <p>ASP.NET Framework Web API on .NET Framework 4.5 with SQL Server. New development, maintenance and performance optimisation, including WebSockets for real-time communication between applications.</p>
+  </div>
+
+  <h2>Selected work</h2>
+  <div class="item">
+    <h3>Sentry Messenger</h3>
+    <p class="meta">Communications &amp; security · .NET 8</p>
+    <p>End-to-end encrypted real-time chat with 1-to-1 and group messaging and calling, and file sharing. I designed and built the distributed backend: RabbitMQ for reliable, high-throughput message delivery, Cassandra as the high-write message store, Redis Cluster for caching, presence and pub/sub with a SignalR backplane across server instances, YARP as reverse proxy and load balancer, and Hangfire for background jobs such as push notifications and delivery receipts.</p>
+    <p class="tech">C# · ASP.NET Core · SignalR · WebSockets · RabbitMQ · Redis Cluster · Cassandra · SQL Server · YARP · Hangfire</p>
+  </div>
+  <div class="item">
+    <h3>Stock Market</h3>
+    <p class="meta">Finance · .NET Framework 4.6.2</p>
+    <p>Real-time virtual trading application. Feature development with the team, performance bottleneck analysis, and bug fixing from QA feedback.</p>
+    <p class="tech">C# · REST API · SignalR · WebSockets · Redis · SQL Server</p>
+  </div>
+  <div class="item">
+    <h3>MyBook</h3>
+    <p class="meta">Finance · .NET Core 6</p>
+    <p>Accounting software for ledger management, invoicing and balance-sheet generation, with PDF and Excel export.</p>
+    <p class="tech">C# · MVC · REST API · Dapper · SQL Server</p>
+  </div>
+  <div class="item">
+    <h3>HR Circle</h3>
+    <p class="meta">Human resources · .NET Core 5</p>
+    <p>HR system for employee records — personal information, job and salary history, banking and performance feedback — with bulk upload and report downloads.</p>
+    <p class="tech">C# · MVC · REST API · Dapper · SQL Server</p>
+  </div>
+  <div class="item">
+    <h3>Solace</h3>
+    <p class="meta">Tourism &amp; hospitality · .NET Framework 4.7</p>
+    <p>Quotations, bookings, accounts and travel itineraries, with CRM, lead follow-up, supplier management, vouchers and reporting. I developed the complete application and its database backend.</p>
+    <p class="tech">C# · Windows Application · SQL Server</p>
+  </div>
+
+  <h2>Skills</h2>
+  <ul>
+    <li><strong>Languages</strong> — C#, JavaScript, jQuery, HTML, CSS</li>
+    <li><strong>Backend</strong> — ASP.NET Core, Web API, REST API, SignalR, RabbitMQ, Hangfire, YARP</li>
+    <li><strong>Databases</strong> — SQL Server, MySQL, PostgreSQL, Redis, Cassandra</li>
+    <li><strong>ORM</strong> — Dapper, Entity Framework, ADO.NET</li>
+    <li><strong>Cloud</strong> — Microsoft Azure: App Service, Azure SQL Database, Azure Functions, Blob Storage, Service Bus, Application Insights, Azure DevOps CI/CD</li>
+  </ul>
+
+  <h2>Certification &amp; education</h2>
+  <ul>
+    <li><strong>Microsoft Technology Associate</strong> — Database Fundamentals (2021)</li>
+    <li><strong>Bachelor of Commerce</strong> — Shri Sahajanand Arts and Commerce College (2011–2014)</li>
+    <li><strong>Languages</strong> — English, Hindi, Gujarati</li>
+  </ul>
+
+  <footer>Manish Parmar · Ahmedabad, India · <a href="mailto:imanishparmar9898@outlook.com">imanishparmar9898@outlook.com</a></footer>
+</main>
 </body>
 </html>
